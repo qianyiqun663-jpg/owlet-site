@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qianyiqun663-jpg.github.io/owlet-site/sitemap.xml
